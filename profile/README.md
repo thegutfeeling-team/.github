@@ -23,3 +23,30 @@
 | **Gut health score**<br>A 25-question survey based on the Gut Dysbiosis Screening Tool (GDST), scored 0 to 89, with what's helping and what to work on. | **Check any food**<br>Type it, snap a photo, scan a barcode or read a label. Get a verdict, an Additive Decoder and a healthier Smart Swap. |
 | **Gut-brain axis, explained**<br>An animated walk-through of how food reaches your brain, with the research behind every claim. | **My gut this week**<br>A food log with plant variety, ultra-processed food days and the DI-GM checklist. |
 | **Made for students**<br>Student Mode, a caffeine tracker and a 1-minute breathing break for exam week. | **Make it yours**<br>5 themes (Kombucha, Blueberry, Beet, Turmeric, Key Lime) in light and dark, and 5 languages. |
+
+<img src="https://raw.githubusercontent.com/thegutfeeling-team/.github/main/profile/divider.svg" width="100%" alt="">
+
+### Private by design
+
+Everything stays on your device. No ads and no selling data. Passwords are stored only as secure hashes, and Under-18 mode keeps teens' data from ever being shared.
+
+> [!NOTE]
+> The GutFeeling is for learning, not a medical diagnosis. Talk to a doctor about any symptoms that worry you.
+
+### Repositories
+
+| Repo | What's inside |
+|---|---|
+| [**thegutfeeling-app**](https://github.com/thegutfeeling-team/thegutfeeling-app) | The Android app (Java, Android Studio) |
+| [**thegutfeeling-team.github.io**](https://github.com/thegutfeeling-team/thegutfeeling-team.github.io) | The website, with the same features and data as the app |
+
+### The team
+
+| **Sasmit Thakur** | **Aarush** | **Arjun** |
+|:---:|:---:|:---:|
+| **Lead Developer & Researcher** | **Head Strategist & Business Lead** | **Website Innovator & Researcher** |
+| Built the Android app and website, and the research behind every claim | Leads strategy, business planning and how The GutFeeling reaches users | Drives the website's design and ideas, and gathers new research |
+
+<img src="https://raw.githubusercontent.com/thegutfeeling-team/.github/main/profile/divider.svg" width="100%" alt="">
+
+<p align="center"><sub>Know your gut. Feed your brain.</sub></p>
