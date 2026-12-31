@@ -42,7 +42,7 @@ Everything stays on your device. No ads and no selling data. Passwords are store
 
 ### The team
 
-| **Aarush** | **Sasmit Thakur** | **Arjun** |
+| **Aarush** | **Sasmit** | **Arjun** |
 |:---:|:---:|:---:|
 | **Head Strategist & Business Lead** | **Lead Developer & Researcher** | **Website Innovator & Researcher** |
 | Leads strategy, business planning and how The GutFeeling reaches users | Built the Android app and website, and the research behind every claim | Drives the website's design and ideas, and gathers new research |
