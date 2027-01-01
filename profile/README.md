@@ -15,6 +15,10 @@
 </p>
 
 <img src="https://raw.githubusercontent.com/thegutfeeling-team/.github/main/profile/divider.svg" width="100%" alt="">
+<p align="center">
+  
+  <img src="https://raw.githubusercontent.com/thegutfeeling-team/.github/main/profile/gutfeeling-devices.gif" width="100%" alt="The GutFeeling on a phone, laptop and iPad: the gut health score, checking a food, the food-to-brain animation, themes, and the weekly gut report.">
+</p>
 
 ### What it does
 
