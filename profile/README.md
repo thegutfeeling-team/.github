@@ -20,7 +20,7 @@
 
 | | |
 |---|---|
-| **Gut health score**<br>A 25-question survey based on the Gut Dysbiosis Screening Tool (GDST), scored 0 to 89, with what's helping and what to work on. | **Check any food**<br>Type it, snap a photo, scan a barcode or read a label. Get a verdict, an Additive Decoder and a healthier Smart Swap. |
+| **Gut health score**<br>A 37-question survey based on the Gut Dysbiosis Screening Tool (GDST), scored 0 to 89, with what's helping and what to work on. | **Check any food**<br>Type it, snap a photo, scan a barcode or read a label. Get a verdict, an Additive Decoder and a healthier Smart Swap. |
 | **Gut-brain axis, explained**<br>An animated walk-through of how food reaches your brain, with the research behind every claim. | **My gut this week**<br>A food log with plant variety, ultra-processed food days and the DI-GM checklist. |
 | **Made for students**<br>Student Mode, a caffeine tracker and a 1-minute breathing break for exam week. | **Make it yours**<br>5 themes (Kombucha, Blueberry, Beet, Turmeric, Key Lime) in light and dark, and 5 languages. |
 
