@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://thegutfeeling-team.github.io"><img src="https://img.shields.io/badge/Try_the_website-3DDC84?style=for-the-badge&logoColor=0A0A0A&labelColor=3DDC84" alt="Try the website"></a>
-  <a href="https://github.com/thegutfeeling-team/thegutfeeling-app"><img src="https://img.shields.io/badge/Android_app-0A0A0A?style=for-the-badge&logo=android&logoColor=3DDC84" alt="Android app"></a>
+    <a href="https://github.com/thegutfeeling-team/thegutfeeling-app/releases/latest"><img src="https://img.shields.io/badge/Download_for_Android-0A0A0A?style=for-the-badge&logo=android&logoColor=3DDC84" alt="Download for Android"></a><img src="https://img.shields.io/badge/Android_app-0A0A0A?style=for-the-badge&logo=android&logoColor=3DDC84" alt="Android app"></a>
   <img src="https://img.shields.io/badge/5_languages-0A0A0A?style=for-the-badge" alt="5 languages">
   <img src="https://img.shields.io/badge/data_stays_on_your_device-0A0A0A?style=for-the-badge" alt="Data stays on your device">
 </p>
