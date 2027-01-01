@@ -1,4 +1,8 @@
 <p align="center">
+  <a href="https://thegutfeeling-team.github.io/conrad/"><img src="https://img.shields.io/badge/Conrad%20Challenge%202026--27-See%20our%20project%20site%20%E2%86%92-3DDC84?style=for-the-badge&labelColor=0A0A0A" alt="See our Conrad Challenge project site"></a>
+</p>
+
+<p align="center">
   <img src="https://raw.githubusercontent.com/thegutfeeling-team/.github/main/profile/banner.svg" width="100%" alt="The GutFeeling: a brain connected to the gut. Know your gut. Feed your brain.">
 </p>
 
